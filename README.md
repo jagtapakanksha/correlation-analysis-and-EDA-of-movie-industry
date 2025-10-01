@@ -1,5 +1,3 @@
-# correlation-analysis-and-EDA-of-movie-industry
-
 # Movie Correlation Analysis and EDA using Python
 This repository provides a movie correlation analysis and exploratory data analysis(EDA) using Python. This analysis aims to explore the relationships and correlation.
 
